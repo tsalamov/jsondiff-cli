@@ -1,0 +1,11 @@
+[project]
+name = "jsondiff-cli"
+version = "0.2.0"
+description = "Compare two JSON documents and print structural differences with paths."
+authors = [{ name = "M. Ellis" }]
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+jsondiff = "jsondiff.cli:main"
